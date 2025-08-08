@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Random Quran Verse</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            font-family: 'Arial', sans-serif;
+            background-color: #f5f5f5;
+            text-align: center;
+        }
+        .verse {
+            font-size: 1.5em;
+            margin: 20px;
+        }
+        .arabic {
+            font-weight: bold;
+            direction: rtl;
+            font-size: 1.8em;
+        }
+    </style>
+</head>
+<body>
+    <div class="verse arabic" id="arabic"></div>
+    <div class="verse" id="english"></div>
+
+    <script>
+        const verses = [
+            {
+                arabic: "إِنَّ مَعَ الْعُسْرِ يُسْرًا",
+                english: "Indeed, with hardship [will be] ease. (94:6)"
+            },
+            {
+                arabic: "اللَّهُ نُورُ السَّمَاوَاتِ وَالْأَرْضِ",
+                english: "Allah is the Light of the heavens and the earth. (24:35)"
+            },
+            {
+                arabic: "وَقُل رَّبِّ زِدْنِي عِلْمًا",
+                english: "And say, My Lord, increase me in knowledge. (20:114)"
+            },
+            {
+                arabic: "وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ",
+                english: "And He is over all things competent. (5:120)"
+            },
+            {
+                arabic: "فَإِنَّ مَعَ الْعُسْرِ يُسْرًا",
+                english: "So verily, with the hardship, there is relief. (94:5)"
+            }
+        ];
+
+        const randomVerse = verses[Math.floor(Math.random() * verses.length)];
+        document.getElementById('arabic').innerText = randomVerse.arabic;
+        document.getElementById('english').innerText = randomVerse.english;
+    </script>
+</body>
+</html>
